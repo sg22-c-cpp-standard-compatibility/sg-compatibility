@@ -11,7 +11,7 @@ See also the [SG22 schedule](https://github.com/orgs/cplusplus/projects/52) for 
 
 ## Chairs
 
-- Nina Dinka Ranns (primarily Working Group 21 - C++)
+- [Timur Doumler (Working Group 21 - C++, chair)](mailto:cpp@timur.audio)
 - [Jan Schultke (Working Group 21 - C++, vice chair)](mailto:janschultke@gmail.com)
 - [JeanHeyd Meneide (primarily Working Group 14 - C)](mailto:wg14@soasis.org)
 
